@@ -1,0 +1,10 @@
+{
+  "selected_model": "Tuned UserKNN + Hybrid (k=50, user=0.70, hybrid=0.30)",
+  "hybrid_neighbours": 50,
+  "user_weight": 0.7,
+  "hybrid_weight": 0.30000000000000004,
+  "explicit_positive_threshold": 7,
+  "seed": 42,
+  "sampled_users": 1000,
+  "candidate_items": 5000
+}

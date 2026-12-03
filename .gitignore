@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+*.zip
+Books.csv
+Ratings.csv
+Users.csv
+final_datasets/
